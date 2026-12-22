@@ -30,7 +30,7 @@ const Hero = () => (
     <div className="order-2 md:order-1">
       <span className="inline-flex items-center gap-2 rounded-full border border-teal-400/30 bg-teal-400/10 px-3 py-1 text-xs font-medium text-teal-300">
         <span className="h-1.5 w-1.5 rounded-full bg-teal-400" />
-        Open to backend engineering roles
+        Open to software engineering roles
       </span>
       <h1 className="mt-6 text-4xl font-bold tracking-tight text-white sm:text-6xl">
         Hi, I&apos;m {profile.shortName.split(" ")[0]}.

@@ -1,13 +1,13 @@
 export const profile = {
   name: "Sudharsan Balaji",
   shortName: "Sudh Balaji",
-  role: "Backend Software Engineer",
+  role: "Software Engineer",
   location: "Dallas, TX",
   email: "sudhb38@gmail.com",
   github: "https://github.com/sudh-balaji",
   linkedin: "https://www.linkedin.com/in/sudhbalaji/",
   summary:
-    "I build reliable backend systems: data pipelines, APIs, and the auth and testing that keep them safe in production. I work across Python, TypeScript, SQL, and AWS, and I currently write Apex at Jade Global.",
+    "I build reliable software end to end, with a focus on the backend: data pipelines, APIs, and the auth and testing that keep them safe in production. I work across Python, TypeScript, SQL, and AWS, and I currently write Apex at Jade Global.",
 };
 
 export const skills = [
