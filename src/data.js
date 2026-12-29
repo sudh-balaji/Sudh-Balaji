@@ -64,8 +64,8 @@ export const experience = [
 
 export const projects = [
   {
-    title: "DraftPoint",
-    subtitle: "Fantasy Esports Platform",
+    title: "Fantasy Esports Platform",
+    subtitle: "Full-Stack Web Application",
     stack: ["TypeScript", "Next.js", "Prisma", "PostgreSQL", "Supabase", "Docker", "GitHub Actions"],
     points: [
       "Daily GitHub Actions pipeline runs a Dockerized vlr.gg scraper and syncs data into PostgreSQL with idempotent, auto-retrying jobs, feeding a scoring engine that turns per-map player stats into fantasy points.",
