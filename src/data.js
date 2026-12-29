@@ -26,19 +26,19 @@ export const experience = [
     location: "Dallas, TX",
     dates: "Apr 2026 – Present",
     points: [
+      "Debugged and fixed the de-identification scripts in Apex batch jobs that were skipping about 15% of records during a sandbox refresh, so all of the millions of records were processed.",
       "Reworked the Apex order fulfillment logic that routes each order to the correct fulfillment site, and wrote an Apex test class covering the new routing rules.",
-      "Monitored, debugged and fixed Apex batch jobs processing millions of records during a sandbox refresh, tracing why records were being skipped and making sure every record was processed.",
     ],
   },
   {
     company: "Agile Engine",
-    title: "Assistant Project Manager",
+    title: "Middle Project Manager",
     location: "Remote (Dallas, TX)",
     dates: "Aug 2025 – Mar 2026",
     points: [
-      "Led tech-debt cleanup of 300+ permission sets and 15+ Salesforce profiles and contributed Apex development, strengthening security posture.",
+      "Led tech-debt cleanup of 300+ permission sets and 15+ Salesforce profiles, using SOQL queries to audit user permissions and flag access beyond what each role needed.",
       "Wrote technical documentation for Apex code behind SMS messaging workflows, speeding developer onboarding.",
-      "Coordinated release scope through daily stand-ups and weekly stakeholder updates.",
+      "Ran daily stand-ups and sent weekly status updates to stakeholders on Salesforce work.",
     ],
   },
   {
@@ -47,7 +47,9 @@ export const experience = [
     location: "Dallas, TX",
     dates: "Jun 2025 – Aug 2025",
     points: [
-      "Wrote Python scripts to benchmark GET and POST response times on REST APIs for enterprise resources (customers, employees, and transactions); queried multiple enterprise databases with SQL for reporting.",
+      "Queried 10 enterprise databases with SQL in DBeaver to answer leadership's customer and transaction data requests.",
+      "Wrote Python scripts to performance-test GET and POST response times on REST APIs, using PostgreSQL.",
+      "Co-built a proof of concept for an AI chatbot on a third-party platform, integrating it with the company's internal system and testing it before rollout.",
     ],
   },
   {
@@ -64,14 +66,14 @@ export const experience = [
 
 export const projects = [
   {
-    title: "DraftPoint",
-    subtitle: "Fantasy Esports Platform",
-    stack: ["TypeScript", "Next.js", "Prisma", "PostgreSQL", "Supabase", "Docker", "GitHub Actions"],
+    title: "Fantasy Esports Platform",
+    subtitle: "Full-Stack Web Application",
+    stack: ["TypeScript", "Next.js", "React", "Prisma", "PostgreSQL", "Supabase", "Docker"],
     points: [
-      "Daily GitHub Actions pipeline runs a Dockerized vlr.gg scraper and syncs data into PostgreSQL with idempotent, auto-retrying jobs, feeding a scoring engine that turns per-map player stats into fantasy points.",
-      "Real-time snake draft, weekly lineups, and head-to-head matchups built on Next.js Server Actions and Supabase Realtime over a 16-model Prisma/PostgreSQL schema.",
-      "Every Server Action secured with session-based auth, league-level authorization, and input validation; database locked behind row-level security.",
-      "CI runs a 300+ test Vitest suite plus security and dependency checks, with code review on every pull request.",
+      "Built a daily GitHub Actions data pipeline that runs a Dockerized vlr.gg scraper and syncs data into PostgreSQL with idempotent, auto-retrying jobs, feeding a scoring engine that turns per-map player stats into fantasy points.",
+      "Engineered a full-stack Valorant fantasy league app with a real-time snake draft, weekly lineups, and head-to-head matchups, using Next.js Server Actions and Supabase Realtime on a 16-model Prisma/PostgreSQL schema.",
+      "Secured every Server Action with session-based auth, league-level authorization, and input validation, and locked the database behind row-level security.",
+      "Set up a GitHub Actions CI pipeline that runs a 300+ test Vitest suite plus security and dependency checks, with code review on every pull request.",
     ],
     github: "https://github.com/sudh-balaji/fantasy-esports",
     live: "https://fantasyesports.vercel.app",
